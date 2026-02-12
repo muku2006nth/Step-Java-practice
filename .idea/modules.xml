@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/twosum.iml" filepath="$PROJECT_DIR$/twosum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Step.iml" filepath="$PROJECT_DIR$/Step.iml" />
     </modules>
   </component>
 </project>
